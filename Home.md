@@ -1,5 +1,3 @@
-Welcome to the NASLib wiki!
+## NASLib Documentation
 
-[Link](https://drive.google.com/drive/folders/1IwkPM_MP1gPY_X8DF_0kCJc9ID1qxJDy?usp=sharing) to tabular benchmarks data.
-
-This page will be updated soon... Thank you for your patience!
+For more detailed information about our project, including setup instructions, usage examples please refer to our [official documentation](https://automl.github.io/NASLib/).
